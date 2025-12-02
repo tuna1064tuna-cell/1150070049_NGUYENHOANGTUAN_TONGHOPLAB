@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/tvCustom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Custom TextView"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="@drawable/rounded_shape"/>
+
+        <!-- EDITTEXT -->
+        <EditText
+            android:id="@+id/edtCustom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nhập nội dung..."
+            android:background="@drawable/edittext_selector"
+            android:padding="15dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- CHECKBOX -->
+        <CheckBox
+            android:id="@+id/chkAgree"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tôi đồng ý"
+            android:layout_marginTop="20dp"/>
+
+        <!-- BUTTON TOAST -->
+        <Button
+            android:id="@+id/btnToast"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="TOAST"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button_selector"
+            android:textColor="#FFFFFF"/>
+
+        <!-- BUTTON DIALOG -->
+        <Button
+            android:id="@+id/btnDialog"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="DIALOG"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/button_selector"
+            android:textColor="#FFFFFF"/>
+
+        <!-- BACK -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Trở về Bài 1"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button_selector"
+            android:textColor="#FFFFFF"/>
+
+        <!-- BUTTON GO TO BAI 3 -->
+        <Button
+            android:id="@+id/btnGoBai3"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Sang Bài 3"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button_selector"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>

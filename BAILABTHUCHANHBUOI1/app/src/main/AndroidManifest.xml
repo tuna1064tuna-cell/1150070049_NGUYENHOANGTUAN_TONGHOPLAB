@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.lab1_tunas">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LAB1_TUNAS"
+        tools:targetApi="31">
+
+        <!-- =============================
+             🧮 LAB 1
+             ============================= -->
+
+        <!-- Bài 1: Máy tính (Màn hình chính) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Bài 2: Xúc xắc -->
+        <activity
+            android:name=".xucxaclab2"
+            android:exported="false" />
+
+        <!-- Bài 3: Gọi điện & Nhắn tin -->
+        <activity
+            android:name=".bai3_goidiennhantin"
+            android:exported="false" />
+
+
+        <!-- =============================
+             🧩 LAB 2
+             ============================= -->
+
+        <!-- Bài 1: Splash Screen -->
+        <activity
+            android:name=".M000ActSplash"
+            android:exported="false" />
+
+        <!-- Bài 2: Loading Screen -->
+        <activity
+            android:name=".M001ActLoading"
+            android:exported="false" />
+
+        <!-- Bài 3: Profile -->
+        <activity
+            android:name=".M002ActProfile"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

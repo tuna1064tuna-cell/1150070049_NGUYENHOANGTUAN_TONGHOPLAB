@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ứng dụng đa ngôn ngữ</string>
+    <string name="hello_text">Xin chào!</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="btn_login">ĐĂNG NHẬP</string>
+    <string name="no_account">Không có tài khoản? Đăng ký ngay</string>
+
+    <!-- Menu chọn ngôn ngữ -->
+    <string name="menu_english">English</string>
+    <string name="menu_vietnamese">Tiếng Việt</string>
+    <string name="menu_french">Tiếng Pháp</string>
+
+    <!-- Chuỗi dùng cho công tắc xoay màn hình -->
+    <string name="rotate_label">Xoay màn hình</string>
+    <string name="switch_on">Bật</string>
+    <string name="switch_off">Tắt</string>
+</resources>

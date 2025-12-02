@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LAB1_TUNAS</string>
+    <string name="hint_number1">Nhập số thứ nhất</string>
+    <string name="hint_number2">Nhập số thứ hai</string>
+    <string name="result_label">Kết quả:</string>
+
+</resources>

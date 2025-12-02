@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi Language App</string>
+
+    <!-- Main screen -->
+    <string name="hello_text">Welcome!</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+
+    <!-- Menu languages -->
+    <string name="menu_english">English</string>
+    <string name="menu_vietnamese">Tiếng Việt</string>
+    <string name="menu_french">Français</string>
+
+    <!-- Strings for rotate switch -->
+    <string name="rotate_label">Rotate screen</string>
+    <string name="switch_on">On</string>
+    <string name="switch_off">Off</string>
+</resources>

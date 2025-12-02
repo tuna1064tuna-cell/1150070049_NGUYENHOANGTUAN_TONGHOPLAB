@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Nhập giá trị -->
+    <EditText
+        android:id="@+id/txtValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập độ dài"
+        android:inputType="numberDecimal" />
+
+    <!-- Spinner đổi từ đơn vị -->
+    <Spinner
+        android:id="@+id/spFromLen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" />
+
+    <!-- Spinner đổi sang đơn vị -->
+    <Spinner
+        android:id="@+id/spToLen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" />
+
+    <!-- Nút đổi độ dài -->
+    <Button
+        android:id="@+id/btnConvertLen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đổi độ dài"
+        android:layout_marginTop="20dp" />
+
+    <!-- Kết quả -->
+    <TextView
+        android:id="@+id/txtResultLen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kết quả:"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
